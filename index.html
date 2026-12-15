@@ -4,24 +4,20 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The HR Office: case 502</title>
-<meta name="claude:search" content="A working HR prototype styled like a detective's cork board, built from a student video case about a star employee who gets special treatment. Visitors pin through tools: an exception log, a private complaint channel, a discipline ladder, a fairness monitor, a coverage planner and a star cost calculator. Black wall lettering, birch-ply sidebar and Polaroid evidence photos.">
-<meta name="description" content="A working prototype of the fixes from 'The Office: rules for everyone… except him'. Exception log, private channel, discipline ladder, fairness monitor, coverage planner and the star cost calculator.">
-<meta name="theme-color" content="#8E6B45">
+<meta name="claude:search" content="A mobile-first HR dashboard styled like a detective's case board, built from a student video case about a star employee who gets special treatment. Each tile opens a working tool: an exception log, a private complaint channel, a discipline ladder, a fairness monitor, a coverage planner and a star cost calculator. Black wall lettering, cork board header and Polaroid evidence photos.">
+<meta name="description" content="Working prototype of the fixes from 'The Office: rules for everyone… except him'.">
+<meta name="theme-color" content="#5A4128">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='26' fill='%23C8232C'/%3E%3Ccircle cx='25' cy='24' r='7' fill='%23fff' opacity='.55'/%3E%3C/svg%3E">
 <link rel="preload" href="fonts/big-shoulders-display-latin-900-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/app.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<div class="shell">
-  <header class="top">
-    <a class="wordmark" href="#board" aria-label="The HR Office, back to the case board">The HR Office</a>
-    <p class="top-case">Case 502 <span>Rules for everyone… except him</span></p>
-    <button class="btn ghost small" id="resetDemo" type="button" title="Put the demo data back to how it started">Reset demo</button>
-  </header>
-  <nav class="rail" id="rail" aria-label="Tools"></nav>
-  <main id="main" tabindex="-1"></main>
-</div>
+<header class="bar">
+  <a class="wordmark" href="#board">The HR Office</a>
+  <button class="reset" id="resetDemo" type="button">Reset demo</button>
+</header>
+<main id="main" tabindex="-1"></main>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script src="js/icons.js"></script>
 <script src="js/data.js"></script>

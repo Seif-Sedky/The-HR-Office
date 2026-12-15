@@ -13,8 +13,8 @@ The case: a manager depends on one star employee, so the rules bend for him and 
 | Private channel | Complaints skip the direct manager and go to an independent HR reviewer. Anonymous or confidential, with a case code to track progress and a 48-hour reply deadline. |
 | Discipline ladder | Same breach, same step: private reminder, then written warning, then review with HR. A missed deliverable is recorded against the task owner. Includes correcting old decisions. |
 | Fairness monitor | Reads the log and the ladder and flags anyone treated differently. Shows excused breaches and a monthly anonymous pulse. |
-| Coverage and time off | Runs the 14-day test: what breaks if someone is away. Understudy readiness, the apprentice clause, and planning 14 unplugged days for sensitive roles. |
-| Star cost calculator | Weighs what the star adds against what the team loses, and checks whether he qualifies for privileges. |
+| Coverage | Runs the 14-day test: what breaks if someone is away. Understudy readiness, the apprentice clause, and planning 14 unplugged days for sensitive roles. |
+| Star cost | Weighs what the star adds against what the team loses, and checks whether he qualifies for privileges. |
 
 ## Run it
 
