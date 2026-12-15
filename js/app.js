@@ -395,8 +395,8 @@
           <path d="M30 160 h90 a45 22 0 0 1 -90 0z" fill="${off ? "#D7263D" : "#1E9A55"}" stroke="#000" stroke-width="3"/>
           <path d="M380 160 h90 a45 22 0 0 1 -90 0z" fill="#3A3A3A" stroke="#000" stroke-width="3"/>
           ${coins(off ? top.load : 1, 75)}${coins(Math.round(avg) || 1, 425)}
-          <text x="75" y="212" text-anchor="middle" style="font:400 22px var(--hand)" fill="${off ? "#D7263D" : "#1E9A55"}">${off ? esc(top.p.name) : "anyone"}</text>
-          <text x="425" y="212" text-anchor="middle" style="font:400 22px var(--hand)">the team</text></g>
+          <text x="75" y="212" text-anchor="middle" style="font:700 22px var(--hand)" fill="${off ? "#D7263D" : "#1E9A55"}">${off ? esc(top.p.name) : "anyone"}</text>
+          <text x="425" y="212" text-anchor="middle" style="font:700 22px var(--hand)">the team</text></g>
         <circle cx="250" cy="80" r="12" fill="#000"/></svg></div>
       ${off ? `<div class="flags">${fl.map((f) => `<div class="sticky"><span>${esc(f.text)}</span>${f.kind === "excused" ? `<button class="btn sm" data-act="reinstateall" data-p="${f.person}">Undo excuses</button>` : `<a class="btn sm" href="#exceptions">Review</a>`}</div>`).join("")}</div>` : `<p class="q" style="margin-top:14px">Balanced. Keep checking.</p>`}`;
     const lineup = `<div class="paper lineup"><span class="tape"></span>${rows.map((r) => `<div class="${r.flag ? "hot" : ""}"><div class="marks">${"<i></i>".repeat(r.ex)}${'<i class="x"></i>'.repeat(r.exc)}</div>${av(r.p.id)}${esc(r.p.name)}</div>`).join("")}</div>
